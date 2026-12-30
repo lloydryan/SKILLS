@@ -1,0 +1,4 @@
+interface:
+  display_name: "Functional QA"
+  short_description: "Functional workflow and regression testing"
+  default_prompt: "Use $functional-qa to test this feature through its critical user workflows."

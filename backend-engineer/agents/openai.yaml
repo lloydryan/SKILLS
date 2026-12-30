@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backend Engineer"
+  short_description: "Pragmatic backend implementation and maintenance"
+  default_prompt: "Use $backend-engineer to implement this backend change with the simplest reliable solution."

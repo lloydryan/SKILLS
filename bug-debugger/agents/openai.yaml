@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bug Debugger"
+  short_description: "Evidence-based diagnosis and minimal bug fixes"
+  default_prompt: "Use $bug-debugger to reproduce, diagnose, and fix this defect with minimal changes."
