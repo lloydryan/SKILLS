@@ -17,13 +17,18 @@ If the design cannot be seen, say that visual inspection is blocked and give onl
 
 ## Inspect at useful scales
 
+Compare the actual output with supplied references and, for photo manipulation, the original photographs when available. Evaluate intentional adaptations against the brief, rather than demanding identical pixels or physical realism from an intentionally graphic composition.
+
 - At thumbnail or reduced scale, evaluate the focal point, reading order, balance, negative space, visual density, and character.
 - At intended reading size or a credible scale simulation, check message clarity, hierarchy, important details, and viewing-distance suitability. State the limits of an on-screen simulation for large-format work.
 - At close detail, inspect spacing, kerning, leading, alignment, mask edges, artifacts, image sharpness, and text against busy backgrounds.
+- For photographic work, compare exposure, temperature, saturation, highlight/midtone/shadow response, and skin treatment across subjects and environment. Identify clipped highlights, crushed blacks, artificial HDR, or excessive sharpening; preserve deliberate reference-based stylization.
+- Check the inferred primary/secondary light, ambient fill, and environmental color against existing highlights and shadows. For physical scenes, inspect contact, cast/form shadows, occlusion, perspective, direction, softness, falloff, and receiving surfaces. Distinguish intentional graphic shadows from implausible attempts at physical grounding; do not require new lighting effects.
+- Inspect hair/clothing boundaries, edge halos/spill, irregular print transitions, grain/material consistency, and front/back ordering of overlaps and atmosphere. Compare source identity and natural proportions where source evidence exists. Flag blanket smoke, repetitive texture, or excessive glow when it weakens actual integration or hierarchy.
 - Compare live text with the approved copy for spelling, grammar, names, dates, prices, units, contact details, and omitted content. Do not rewrite factual or legal copy as a cosmetic fix.
 - Inspect frames, bounds, clipping, masks, hidden layers, and overflow indicators through supported document queries where possible. A screenshot cannot prove the absence of overset text outside a visible frame.
 - Check logo usage, palette, typography, imagery, and graphic language against actual brand assets or the stated identity direction. Diagnose generic AI aesthetics through specific purposeless effects, stock imagery, repetitive layouts, or artificial type; do not penalize an intentional style merely for being bold or ornate.
-- Inspect native layer types and organization: live text, editable vectors, separate image layers, named groups, original resources, nondestructive masks/adjustments, and the saved editable master. Treat export quality and native editability as separate evidence.
+- Inspect native layer types and organization: live text, editable vectors, separate image layers, named groups, original resources, nondestructive masks/adjustments, and the saved editable master. For claimed photographic edits, verify adjustment scope, masks, enabled effects, and separately editable lighting/shadow treatments through supported queries. Treat export quality and native editability as separate evidence.
 
 ## Score consistently
 

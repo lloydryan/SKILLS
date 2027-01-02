@@ -1,6 +1,6 @@
 ---
 name: affinity-reference-analysis
-description: "Inspect supplied design references and translate their composition, typography, color, and visual character into editable Affinity designs with close, balanced, or creative reference fidelity."
+description: "Analyze supplied design references for composition, typography, grading, lighting, and depth; adapt their principles into editable Affinity designs with the requested reference fidelity."
 ---
 
 # Affinity Reference Analysis
@@ -26,6 +26,14 @@ Identify the overall style and art direction, then connect observable choices to
 
 Give concise, evidence-based design rationale, not merely an inventory of objects. Distinguish essential characteristics from incidental content, artifacts, or weaknesses. For multiple references, identify a shared visual language and assign compatible roles to their strongest features. Resolve conflicts deliberately instead of assembling unrelated details from every image.
 
+## Interpret color, light, and depth
+
+For photographic references, determine the intended mood and treatment before selecting a palette or grading approach. Identify white balance/temperature, saturation, black/white points, highlight rolloff, midtone contrast, shadow color, and skin treatment. Distinguish intentional stylization from clipping, compression, or a poor reproduction; do not infer an exact preset or adjustment recipe from the finished pixels.
+
+Read primary and visible secondary light from highlights, form/cast shadows, reflections, and ambient fill. Describe direction, apparent hardness, relative intensity, temperature, and environmental bounce with appropriate uncertainty. Identify whether shadows establish real contact/perspective or graphic layer separation. Read depth through overlap, scale, tonal separation, sharpness, texture, and atmosphere rather than assuming smoke or rim light is required.
+
+Compare these relationships with the user's source assets before execution. Identify which exposure, color, masks, or local lighting differences can be corrected without erasing identity or natural proportions. Flag opposing illumination, missing crop coverage, or inadequate detail when these limit the match. Adapt the reference's logic to the assets; do not mechanically copy every effect or add unsupported highlights and shadows. For nonphotographic work, assess the illustrated or graphic lighting language without inventing physical light sources.
+
 ## Choose the fidelity
 
 Follow an explicit user preference; otherwise default to **balanced adaptation**. Infer a clear preference from the request rather than asking about every minor choice.
@@ -49,7 +57,7 @@ Keep typography editable whenever technically possible. Report missing fonts and
 ## Compare and refine
 
 1. Render or capture the actual Affinity document and inspect it alongside the reference at comparable whole-layout scales; inspect detail separately when needed.
-2. Compare composition, focal priority, type proportions and rhythm, spacing, color relationships, crop/layering, density, and overall visual character. Align crops/aspect ratios when comparing so framing differences are not mistaken for design defects.
+2. Compare composition, focal priority, type proportions and rhythm, spacing, color grading and skin treatment, lighting direction/quality, shadow behavior, crop/layering, depth, texture, density, and overall visual character as relevant. Align crops/aspect ratios when comparing so framing differences are not mistaken for design defects.
 3. Distinguish intentional adaptations from execution mistakes against the chosen fidelity mode. Correct meaningful unintended differences while preserving improvements required by the brief.
 4. Re-render after corrections and inspect again. Continue while useful, supported corrections remain; if access, missing assets, or SDK limits prevent the intended fidelity, report the gap rather than claiming a match.
 

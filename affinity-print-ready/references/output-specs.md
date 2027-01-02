@@ -17,6 +17,8 @@ For screen graphics, use an appropriate RGB output profile, commonly sRGB when t
 
 Distinguish **assigning** a profile, which changes how existing numbers are interpreted, from **converting** into a profile, which changes numbers to preserve appearance within the destination gamut. Inspect significant conversions and use soft proofing only when actually supported and available. Label a screen proof as a simulation, not a contract proof. Apply total ink limits, black generation, overprint, and spot-color requirements only from a verified production specification and supported controls; small text often needs a different black treatment from large solid areas.
 
+For graded photography and composites, preserve the creative master and compare the actual output with it in an appropriate color-managed view. Watch for gamut shifts in saturated colors, skin hue changes, blocked shadow detail, highlight clipping, banding in smooth shadows/atmosphere, and altered blend-mode or mask edges. Keep any necessary output compensation separate from the source grade and tied to that destination. Inspect at final reproduction scale as well as close detail: fine ink wear or grain can merge, disappear, or become distracting after scaling/compression. A screen comparison cannot certify physical print color without the relevant proofing conditions.
+
 ## Choose a format
 
 | Output | Appropriate use and checks |

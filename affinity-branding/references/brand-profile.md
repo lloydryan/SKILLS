@@ -12,7 +12,7 @@ Read when recording or reusing a client's identity. Store the resulting profile 
 | Logo assets | Approved original files and variants, aspect ratio, placement, clear space, minimum size, background restrictions; cite the guideline or mark the rule as proposed. |
 | Color roles | Primary, supporting, neutral, accent; screen values and profile-dependent print values when verified; allowed combinations and restrictions. |
 | Type system | Families, exact faces/weights, roles, hierarchy, spacing, license/availability status, approved substitutions. |
-| Imagery | Subject matter, sourcing, crop, light, treatment, photography/illustration character, and unsuitable approaches. |
+| Imagery | Subject matter, sourcing, crop, photography/illustration character, and unsuitable approaches. Record approved reference paths; lighting direction/softness and ambient character; grading temperature, contrast, saturation, skin treatment, shadow/depth language, and allowed stylization when established. Distinguish shared visual goals from source-specific corrections and mark inferred treatments as proposals. |
 | Graphic elements | Reusable motifs, shapes, textures, strokes, effects, editable source paths, and allowed variations. |
 | Composition | Grid tendencies, spacing relationships, density, focal priorities, and how layouts may adapt. |
 | Applications | Requested print/digital formats, examples, output profiles, and production exceptions. |

@@ -1,11 +1,11 @@
 ---
 name: affinity-poster-design
-description: "Create and art-direct editable posters, advertisements, academic posters, and social graphics in Affinity. Use for a complete layout or redesign; coordinates relevant design specialties."
+description: "Create or refine editable Affinity posters, advertisements, academic posters, and social graphics, including photographic color grading and image compositing within those layouts."
 ---
 
 # Affinity Poster Design
 
-Create distinctive, professionally composed Affinity designs that the user can continue editing by hand. This is the primary coordination skill for complete posters and related graphics; use only the specialties the assignment needs.
+Create distinctive, professionally composed Affinity designs that the user can continue editing by hand. This is the primary coordination skill for posters and related graphics, including integrating photography; use only the specialties the assignment needs. During refinement, preserve the approved layout and major elements unless a redesign is requested. Changing a layout does not authorize altering a subject's facial identity or natural proportions.
 
 ## Establish the direction
 
@@ -19,7 +19,7 @@ Create distinctive, professionally composed Affinity designs that the user can c
 
 Discover available Affinity MCP tools and read the live SDK preamble and relevant documentation before scripting. When installed, the `affinity` skill provides operational guidance; these design decisions remain usable without it. Verify current capabilities rather than inventing tool names, SDK methods, export flags, or font support.
 
-Inspect the target document, dimensions, layers, fonts, and application version. Work only on the document the user identified or one created for this task. Preserve original assets and save an editable working copy under a new name before changing an existing client document; obtain permission before overwriting an existing file. Honor the application's actual file-access permissions.
+Inspect the target document, dimensions, layers, fonts, and application version. Render and inspect an existing composition before making visible changes. Work only on the document the user identified or one created for this task. Preserve original assets and save an editable working copy under a new name before changing an existing client document; obtain permission before overwriting an existing file. Honor the application's actual file-access permissions.
 
 ## Compose and build
 
@@ -31,6 +31,12 @@ Inspect the target document, dimensions, layers, fonts, and application version.
 6. Use color, texture, illustration, gradients, shadows, or decorative elements only when they support the chosen direction. Restraint may mean few elements or a controlled dense composition; it does not mandate minimalism.
 
 Never flatten the entire composition or substitute a generated poster image for an editable Affinity design. If generated imagery is requested, treat it as an image component with separate live typography and vector structure.
+
+## Integrate photography
+
+For photographic grading, relighting, cutouts, or image compositing, read [references/photographic-compositing.md](references/photographic-compositing.md). It covers source-light analysis, individual grading, edge treatment, physical versus graphic shadows, and depth. Skip that workflow for designs without relevant photographic work.
+
+Choose treatments from the inspected reference and actual source lighting. Use separate, clipped or nested adjustments and masked lighting/shadow layers as supported; do not impose one preset on every photograph or add every possible effect. Preserve facial identity, natural proportions, and original photographic detail. In a graphic montage, use intentional overlap and tonal separation without pretending the subjects share a physical ground plane.
 
 ## Coordinate relevant specialties
 
@@ -47,7 +53,7 @@ The following skills are optional specialists, not mandatory stages or dependenc
 
 ## Inspect and deliver
 
-Render or capture the actual target document through a supported tool. Inspect the whole composition at thumbnail and intended display size, then inspect text, edges, masks, image quality, overflow, and clipping in detail. Correct meaningful defects in small steps and inspect the revised render. Check important copy against the brief and verify the native layer structure separately from the preview.
+Render or capture the actual target document through a supported tool. Inspect the whole composition at thumbnail and intended display size, then inspect text, edges, masks, image quality, overflow, and clipping in detail. For photographic work, compare the actual grading, lighting, shadows, and integration with the reference and the original sources. Correct meaningful defects in small steps, rendering and inspecting after each major refinement. Check important copy against the brief and verify the native layer structure separately from the preview. A successful edit command is not evidence of a successful visual result; report unresolved source or inspection limits instead of claiming completion from settings alone.
 
 Save the editable native document and requested exports under distinct names. Report paths, dimensions, design direction, any missing assets or fonts, and what was actually inspected. Do not claim a visual review occurred when the render could not be seen.
 

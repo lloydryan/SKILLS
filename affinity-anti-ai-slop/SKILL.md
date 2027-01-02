@@ -28,13 +28,24 @@ Describe concrete evidence: which element competes with the headline, which repe
 
 These are diagnostic prompts, not bans. Preserve intentional gradients, maximalism, vintage ornament, expressive distortion, luxury detail, playful shapes, or experimental composition when they serve the project. Do not replace every design with neutral minimalism or reduce character simply to make it cleaner.
 
+## Check photographic integration
+
+When photography or compositing is present, inspect the actual result against the reference and source assets where available:
+
+- **Light and shadows:** Look for opposing illumination, unexplained rim lights/glow, inconsistent shadow direction or softness, floating contacts, and dark outlines masquerading as ambient occlusion. Establish the light and receiving surface before correcting a physical shadow. Preserve deliberate graphic shadows when they fit the reference.
+- **Color and skin:** Look for temperature/exposure mismatches, oversaturated skin, crushed clothing, clipped highlights, artificial HDR, or a global preset that conceals differences between photographs. Correct individual sources with scoped adjustments while preserving natural complexions or the reference's explicit stylization.
+- **Edges and identity:** Look for spill, halos, lost hair/fabric, uniformly feathered silhouettes, artificial color fades, changed facial features, or distorted proportions. Refine masks locally and preserve original photographic detail; do not hide weak edges with more atmosphere.
+- **Texture and depth:** Look for excessive sharpening, mismatched grain, repeated procedural holes, evenly spread distress, and generic smoke that flattens overlaps. Match texture scale/material and use selective overlap, tonal separation, and motivated shadows. Add reflections or bounce only where the scene supports them.
+
+An effect is not a remedy simply because it is irregular, cinematic, or technically elaborate. Keep it only when the inspected composition improves. These checks do not require adding photography or realistic lighting to a typographic or illustrative design.
+
 ## Refine within scope
 
 - Prioritize changes by their effect on communication: hierarchy and concept before decorative polish. Preserve useful irregularity, recognizable brand elements, approved content, and the user's selected direction.
 - When refinement is authorized, make coherent changes to the design itself. If the user requests critique only, provide prioritized findings and concrete remedies without editing the document.
 - Discover the available Affinity MCP capabilities and consult live SDK documentation before automating edits. The installed `affinity` skill can supply operational details when available; never invent APIs or assume an effect is supported.
 - Inspect the target layers and protect the existing client file with a separately named working copy. Never overwrite it without permission. Preserve source assets, live text, editable vectors, separate image layers, meaningful names, and useful groups. Use nondestructive masks and adjustments where supported; never flatten the entire composition.
-- Render the revised document and compare it with the original and intended direction. Confirm that removing an effect did not erase hierarchy or brand character. Inspect detail as well as the thumbnail composition.
+- Render and inspect after each major refinement, comparing with the original, supplied reference, and intended direction. Confirm that removing an effect did not erase hierarchy or brand character. Inspect detail as well as the thumbnail composition; correct visible problems and inspect the updated result again. If source or tool limits prevent a correction, report the remaining issue rather than declaring success from an executed command.
 
 ## Handoff
 
