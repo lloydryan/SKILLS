@@ -1,0 +1,3 @@
+interface:
+  display_name: "Affinity Print Ready"
+  short_description: "Prepare verified print and digital Affinity exports"
